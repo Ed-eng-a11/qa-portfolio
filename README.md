@@ -2,7 +2,7 @@
 
 QA Engineer trained in the **TripleTen QA Engineering bootcamp** (2026), with hands-on work in manual testing of web, mobile and API products and in API test automation with Python. Bilingual in English and Spanish. Based in the Mexico City area and open to remote work.
 
-This repository collects the graded projects from the bootcamp. Each project has an English write-up covering the context, my approach, the results, the bugs I found, evidence, and a summary of the reviewer's feedback. The original deliverables are included in Spanish, the language of the course, each with a PDF copy you can read in the browser.
+This repository collects the graded projects from the bootcamp. Each project has an English write-up covering the context, my approach and the results, plus the bugs I found and the evidence where the project involved test execution, and a summary of the reviewer's feedback. The original deliverables are included in Spanish, the language of the course, each with a PDF copy you can read in the browser.
 
 ## Projects
 
