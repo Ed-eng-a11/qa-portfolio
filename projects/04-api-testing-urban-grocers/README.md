@@ -102,7 +102,7 @@ Two patterns stand out:
 
 ## Skills shown
 
-REST API testing with Postman · reading apiDoc and backend requirements · equivalence partitioning and boundaries for URL parameters and JSON bodies · documenting assumptions where requirements are silent · HTTP status codes (200, 400, 404, 405, 500) · API bug reports in Jira · iterating on review feedback
+REST API testing with Postman · reading apiDoc and backend requirements · equivalence partitioning and boundaries for URL parameters and JSON bodies · documenting assumptions where requirements are silent · HTTP status codes (200, 400, 404, 500) · API bug reports in Jira · iterating on review feedback
 
 ## Deliverables (in Spanish)
 
