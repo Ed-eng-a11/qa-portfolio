@@ -79,7 +79,7 @@ Some reports cover several cases with the same root cause, so the 19 failed case
 |---|---|---|---|---|
 | API-003 | `deliveryTime` before the window | `7` | `200`, `isItPossibleToDeliver: false` | `200`, `true`, host cost 3, client cost 5 |
 | API-003 | `deliveryTime` after the window | `23` | `200`, `isItPossibleToDeliver: false` | `200`, `true`, host cost 3, client cost 5 |
-| API-005 | `deliveryTime` with the wrong data type | `"nueve"` | `400` | `200`, `true`, host cost 5, client cost 0 |
+| API-005 | `deliveryTime` with the wrong data type | `"nueve"` (sent with `productsWeight` 6) | `400` | `200`, `true`, host cost 5, client cost 0 |
 | API-004 | `deliveryTime` missing | *(omitted)* | `400` | `200`, `true`, host cost 3, client cost 0 |
 | API-006 | `productsWeight` above the maximum | `6.1` | `200`, `isItPossibleToDeliver: false` | `200`, `true`, host cost 5, client cost 0 |
 | API-006 | Negative `productsWeight` | `-2` | `200`, `isItPossibleToDeliver: false` | `200`, `true`, host cost 3, client cost 0 |
